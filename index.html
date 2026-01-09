@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PC Builds BG</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./routes.js" defer></script>
+    <script src="./nav.js" defer></script>
+  </head>
+
+  <body>
+    <div class="bg">
+      <span class="noise"></span>
+    </div>
+
+    <div class="app">
+      <header class="topbar glass panel-hover">
+        <div class="brand">
+          <div class="logo" aria-hidden="true"></div>
+          <div class="brand-text">
+            <div class="name">PC Builds BG</div>
+            <div class="tag">минималистичен билд помощник</div>
+          </div>
+        </div>
+
+        <!-- nav.js ще напълни това -->
+        <nav class="nav" aria-label="Main navigation"></nav>
+
+        <div class="actions">
+          <button class="btn btn-ghost" type="button">Вход</button>
+        </div>
+      </header>
+
+      <main class="grid">
+        <section class="hero glass panel-hover">
+          <div class="pill">
+            <span class="dot" aria-hidden="true"></span>
+            Билдове, сетъпи и периферия
+          </div>
+
+          <h1>
+            Намери билд за <span class="grad">игри</span>, <span class="grad">работа</span> или
+            <span class="grad">стрийм</span>.
+          </h1>
+
+          <p class="muted">
+            Примерни билдове за различни нужди + идеи за сетъпи и периферия, подбрани с фокус върху баланс и реална
+            употреба.
+          </p>
+
+          <div class="mini-stats">
+            <div class="stat glass-soft hoverable">
+              <div class="stat-label">Категории</div>
+              <div class="stat-value">Entry → High-End</div>
+            </div>
+
+            <div class="stat glass-soft hoverable">
+              <div class="stat-label">Фокус</div>
+              <div class="stat-value">Price/Perf</div>
+            </div>
+
+            <div class="stat glass-soft hoverable">
+              <div class="stat-label">Екосистема</div>
+              <div class="stat-value">билд • сетъп • периферия</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="cards">
+          <article class="card glass hoverable">
+            <div class="icon icon-builds" aria-hidden="true"></div>
+            <h3>Builds</h3>
+            <p class="muted">
+              Примерни конфигурации за игри, работа и стрийм, подбрани по бюджет и нужди.
+            </p>
+            <a class="link" href="./builds.html">Отвори Builds →</a>
+          </article>
+
+          <article class="card glass hoverable">
+            <div class="icon icon-ideas" aria-hidden="true"></div>
+            <h3>Ideas</h3>
+            <p class="muted">
+              Идеи за билдове, сетъпи и периферия – инспирация и реални примери.
+            </p>
+            <a class="link" href="./ideas.html">Отвори Ideas →</a>
+          </article>
+        </section>
+
+        <section class="strip glass panel-hover">
+          <div>
+            <div class="strip-title">Най-важното правило</div>
+            <div class="muted">Баланс: части + съвместимост + бъдещ ъпгрейд.</div>
+          </div>
+
+          <div class="strip-right">
+            <div class="chip">AM5 / LGA1700</div>
+            <div class="chip">DDR5</div>
+            <div class="chip">PSU quality</div>
+            <div class="chip">Airflow</div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer muted">
+        © <span id="y"></span> PC Builds BG • made for the BG community
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

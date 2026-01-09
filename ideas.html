@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PC Builds BG • Ideas</title>
+  <link rel="stylesheet" href="./styles.css" />
+    <script src="./routes.js" defer></script>
+    <script src="./nav.js" defer></script>
+</head>
+
+<body>
+  <div class="bg">
+    <span class="noise"></span>
+  </div>
+
+  <div class="app">
+    <!-- Topbar -->
+    <header class="topbar glass panel-hover">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div class="brand-text">
+          <div class="name">PC Builds BG</div>
+          <div class="tag">community идеи и постове</div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Main navigation"></nav>
+
+      <div class="actions">
+        <button class="btn btn-ghost" type="button">Вход</button>
+      </div>
+    </header>
+
+    <main class="grid">
+      <!-- Intro -->
+      <section class="page-hero glass panel-hover">
+        <div class="pill">
+          <span class="dot" aria-hidden="true"></span>
+          Ideas • community zone
+        </div>
+
+        <h1>
+          Място за <span class="grad">снимки</span> и <span class="grad">дискусии</span>.
+        </h1>
+
+        <p class="muted">
+          Тук ще събираме реални билдове, сетъпи и периферия от хората, плюс текст постове тип
+          “какво мислите за…”, “струва ли си…”, “help ми с избор”.
+        </p>
+
+        <div class="ideas-tip glass-soft">
+          Две секции: <b>Photo drops</b> (снимки) и <b>Text posts</b> (дискусии). Засега само “coming soon”.
+        </div>
+      </section>
+
+      <!-- Two posting panels -->
+      <section class="ideas-two">
+        <!-- Left: photos -->
+        <article class="idea-panel glass hoverable">
+          <div class="idea-head">
+            <div class="idea-icon builds" aria-hidden="true"></div>
+            <div>
+              <div class="idea-title">Photo drops</div>
+              <div class="muted idea-sub">билдове • сетъпи • периферия</div>
+            </div>
+          </div>
+
+          <div class="idea-body">
+            <div class="coming">
+              <div class="coming-title">Coming soon</div>
+              <div class="muted">
+                Ще можеш да качваш снимки + кратко описание (части, бюджет, какво е целта).
+              </div>
+            </div>
+
+            <div class="idea-mini glass-soft">
+              <div class="mini-row">
+                <span class="mini-label">Примери:</span>
+                <span class="mini-value">“моя 1440p билд”, “desk setup”, “нова мишка”</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="idea-foot">
+            <button class="btn btn-ghost" type="button" disabled aria-disabled="true">
+              Качи снимка (soon)
+            </button>
+          </div>
+        </article>
+
+        <!-- Right: text -->
+        <article class="idea-panel glass hoverable">
+          <div class="idea-head">
+            <div class="idea-icon ideas" aria-hidden="true"></div>
+            <div>
+              <div class="idea-title">Text posts</div>
+              <div class="muted idea-sub">въпроси • мнения • дискусии</div>
+            </div>
+          </div>
+
+          <div class="idea-body">
+            <div class="coming">
+              <div class="coming-title">Coming soon</div>
+              <div class="muted">
+                Постове тип “какво мислите за RX 7800 XT?”, “добро ли е това PSU?”, “коя клавиатура?”.
+              </div>
+            </div>
+
+            <div class="idea-mini glass-soft">
+              <div class="mini-row">
+                <span class="mini-label">Примери:</span>
+                <span class="mini-value">“help за избор”, “rate my list”, “upgrade dilemma”</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="idea-foot">
+            <button class="btn btn-ghost" type="button" disabled aria-disabled="true">
+              Нов пост (soon)
+            </button>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer muted">
+      © <span id="y"></span> PC Builds BG • made for the BG community
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

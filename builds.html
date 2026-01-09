@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PC Builds BG • Builds</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./routes.js" defer></script>
+    <script src="./nav.js" defer></script>
+    <script src="./builds.js" defer></script>
+  </head>
+
+  <body>
+    <div class="bg">
+      <span class="noise"></span>
+    </div>
+
+    <div class="app">
+      <header class="topbar glass panel-hover">
+        <div class="brand">
+          <div class="logo" aria-hidden="true"></div>
+          <div class="brand-text">
+            <div class="name">PC Builds BG</div>
+            <div class="tag">примерни билдове по нужди</div>
+          </div>
+        </div>
+
+        <!-- nav.js ще го пълни -->
+        <nav class="nav" aria-label="Main navigation"></nav>
+
+        <div class="actions">
+          <button class="btn btn-ghost" type="button">Вход</button>
+        </div>
+      </header>
+
+      <main class="grid">
+        <section class="page-hero glass panel-hover">
+          <div class="pill">
+            <span class="dot" aria-hidden="true"></span>
+            Builds • по бюджет и нужди
+          </div>
+
+          <div class="page-hero-top">
+            <div>
+              <h1>Избери <span class="grad">примерен билд</span> за твоята цел.</h1>
+              <p class="muted">
+                Филтрирай по цел и бюджет. Всяка карта е стартова точка – после си я донастройваш по наличности.
+              </p>
+            </div>
+
+            <div class="results glass-soft">
+              <div class="results-label">Показани</div>
+              <div class="results-value"><span id="resultsCount">0</span> билд(а)</div>
+              <button class="btn btn-ghost btn-sm" id="resetFilters" type="button">Reset</button>
+            </div>
+          </div>
+
+          <!-- Filters: Goal + Budget only -->
+          <div class="filters glass-soft" id="filters">
+            <div class="filter-group">
+              <span class="filter-label">Цел</span>
+              <div class="chips" data-filter="goal">
+                <button class="chip-btn active" type="button" data-value="all">All</button>
+                <button class="chip-btn" type="button" data-value="gaming">Gaming</button>
+                <button class="chip-btn" type="button" data-value="work">Work</button>
+                <button class="chip-btn" type="button" data-value="streaming">Streaming</button>
+                <button class="chip-btn" type="button" data-value="budget">Budget</button>
+                <button class="chip-btn" type="button" data-value="quiet">Quiet</button>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <span class="filter-label">Бюджет</span>
+              <div class="chips" data-filter="budget">
+                <button class="chip-btn active" type="button" data-value="all">All</button>
+                <button class="chip-btn" type="button" data-value="800-1200">800–1200</button>
+                <button class="chip-btn" type="button" data-value="1200-2000">1200–2000</button>
+                <button class="chip-btn" type="button" data-value="2000-3500">2000–3500</button>
+                <button class="chip-btn" type="button" data-value="3500+">3500+</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="builds-grid" id="buildsGrid">
+          <article class="build-card glass hoverable" data-goal="gaming" data-budget="1200-2000">
+            <div class="build-top">
+              <div>
+                <div class="build-title">1080p Esports Beast</div>
+                <div class="muted build-sub">CS2 / Valorant / Fortnite • high FPS</div>
+              </div>
+              <div class="build-badge">1200–1800 лв.</div>
+            </div>
+
+            <div class="build-specs">
+              <div class="spec"><span>CPU</span><b>Ryzen 5 / i5</b></div>
+              <div class="spec"><span>GPU</span><b>RTX 4060 / RX 7600</b></div>
+              <div class="spec"><span>RAM</span><b>32GB</b></div>
+              <div class="spec"><span>SSD</span><b>1TB NVMe</b></div>
+            </div>
+
+            <div class="build-actions">
+              <button class="btn btn-ghost" type="button">Запази</button>
+            </div>
+          </article>
+
+          <article class="build-card glass hoverable" data-goal="gaming" data-budget="2000-3500">
+            <div class="build-top">
+              <div>
+                <div class="build-title">1440p Balanced Gaming</div>
+                <div class="muted build-sub">AAA + multiplayer • sweet spot</div>
+              </div>
+              <div class="build-badge">2000–3200 лв.</div>
+            </div>
+
+            <div class="build-specs">
+              <div class="spec"><span>CPU</span><b>Ryzen 7 / i5/i7</b></div>
+              <div class="spec"><span>GPU</span><b>RTX 4070 / RX 7800 XT</b></div>
+              <div class="spec"><span>RAM</span><b>32GB</b></div>
+              <div class="spec"><span>SSD</span><b>1–2TB</b></div>
+            </div>
+
+            <div class="build-actions">
+              <button class="btn btn-ghost" type="button">Запази</button>
+            </div>
+          </article>
+
+          <article class="build-card glass hoverable" data-goal="work" data-budget="3500+">
+            <div class="build-top">
+              <div>
+                <div class="build-title">Creator Workstation</div>
+                <div class="muted build-sub">Premiere / Blender • multi-core</div>
+              </div>
+              <div class="build-badge">3500+ лв.</div>
+            </div>
+
+            <div class="build-specs">
+              <div class="spec"><span>CPU</span><b>Ryzen 9 / i9</b></div>
+              <div class="spec"><span>GPU</span><b>RTX 4070+ / 7900</b></div>
+              <div class="spec"><span>RAM</span><b>64GB</b></div>
+              <div class="spec"><span>SSD</span><b>2TB NVMe</b></div>
+            </div>
+
+            <div class="build-actions">
+              <button class="btn btn-ghost" type="button">Запази</button>
+            </div>
+          </article>
+
+          <article class="build-card glass hoverable" data-goal="budget" data-budget="800-1200">
+            <div class="build-top">
+              <div>
+                <div class="build-title">Budget 1080p</div>
+                <div class="muted build-sub">max value • used market friendly</div>
+              </div>
+              <div class="build-badge">800–1200 лв.</div>
+            </div>
+
+            <div class="build-specs">
+              <div class="spec"><span>CPU</span><b>Ryzen 5 / i3/i5</b></div>
+              <div class="spec"><span>GPU</span><b>RX 6600 / used</b></div>
+              <div class="spec"><span>RAM</span><b>16–32GB</b></div>
+              <div class="spec"><span>SSD</span><b>1TB</b></div>
+            </div>
+
+            <div class="build-actions">
+              <button class="btn btn-ghost" type="button">Запази</button>
+            </div>
+          </article>
+
+          <article class="build-card glass hoverable" data-goal="quiet" data-budget="1200-2000">
+            <div class="build-top">
+              <div>
+                <div class="build-title">Quiet Build</div>
+                <div class="muted build-sub">тихо • cool airflow • low noise</div>
+              </div>
+              <div class="build-badge">1200–2000 лв.</div>
+            </div>
+
+            <div class="build-specs">
+              <div class="spec"><span>CPU</span><b>efficient CPU</b></div>
+              <div class="spec"><span>GPU</span><b>mid-range</b></div>
+              <div class="spec"><span>RAM</span><b>32GB</b></div>
+              <div class="spec"><span>Case</span><b>silent / mesh</b></div>
+            </div>
+
+            <div class="build-actions">
+              <button class="btn btn-ghost" type="button">Запази</button>
+            </div>
+          </article>
+
+          <div class="empty glass-soft" id="emptyState" hidden>
+            Няма билдове за тези филтри. Пробвай да смениш цел или бюджет.
+          </div>
+        </section>
+
+        <section class="strip glass panel-hover">
+          <div>
+            <div class="strip-title">Как да четеш билдовете</div>
+            <div class="muted">Гледай целта → бюджета → баланса. После оптимизирай по наличности.</div>
+          </div>
+
+          <div class="strip-right">
+            <div class="chip">Gaming</div>
+            <div class="chip">Work</div>
+            <div class="chip">Streaming</div>
+            <div class="chip">Budget</div>
+            <div class="chip">Quiet</div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer muted">
+        © <span id="y"></span> PC Builds BG • made for the BG community
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
